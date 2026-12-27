@@ -7,7 +7,7 @@ Breve descripción de qué va a hacer el proyecto.
 ## Objetivos / Checklist
 
 - [x] Estructura inicial del proyecto (`index.js`, `styles.css`, `javascript.js`)
-- [ ] Armar la interfaz (pantalla y botones)
+- [x] Armar la interfaz (pantalla y botones)
 - [ ] Logica de operaciones basicas (suma, resta, division y multiplicacion)
 - [ ] Botones de limpiar y borrar ultimo digito
 - [ ] Manejo de errores
