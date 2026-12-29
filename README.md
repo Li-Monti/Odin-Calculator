@@ -25,12 +25,14 @@ Calculadora web hecha con HTML, CSS y JS que permite realizar operaciones basica
 
 ## Cómo ejecutarlo
 1. Clonar el repositorio
+1. Clonar el repositorio:
 ```bash
 git clone https://github.com/Li-Monti/Odin-Calculator.git
-
-2. Entrar a la carpeta del proyecto
-
-cd Odin-Calculator
-
-3. Abrir `index.html` en el navegador
 ```
+
+2. Entrar a la carpeta del proyecto:
+```bash
+cd Odin-Calculator
+```
+
+3. Abrir `index.html` en el navegador.
