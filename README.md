@@ -8,9 +8,9 @@ Breve descripción de qué va a hacer el proyecto.
 
 - [x] Estructura inicial del proyecto (`index.js`, `styles.css`, `javascript.js`)
 - [x] Armar la interfaz (pantalla y botones)
-- [ ] Logica de operaciones basicas (suma, resta, division y multiplicacion)
-- [ ] Botones de limpiar y borrar ultimo digito
-- [ ] Manejo de errores
+- [x] Logica de operaciones basicas (suma, resta, division y multiplicacion)
+- [x] Botones de limpiar y borrar ultimo digito
+- [x] Manejo de errores
 - [ ] Soporte para teclado
 
 ## Tecnologías
